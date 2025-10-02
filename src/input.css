@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@theme {
+    --breakpoint-*: initial;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl:1200px;
+  }
+  @theme {
+    --shadow: 0px 0px 6px 0px rgba(122,112,122,1);
+   
+  }
+  @utility container {
+    margin-inline: auto;
+    
+  }
+  @layer base{
+    h1{
+        @apply text-white sm:leading-8 md:leading-8 lg:leading-[96px];
+    }
+    h2{
+      @apply text-white text-[50px] mb-10 font-semibold text-center;
+    }
+  h4{
+    @apply font-bold text-[56px] text-white;
+  }
+  
+    p{
+        @apply mb-10 text-white text-xl font-light leading-[30px];
+    }
+    li{
+      @apply m-auto font-semibold text-[18px];
+    }
+  }
+  @layer components{
+    .btn{
+        @apply bg-white text-black py-3 px-10 md:px-[50px] md:py-5 rounded-full;
+    }
+    .ft{
+     font-weight: 400;
+     line-height: 18px;
+     margin-bottom: 24px;
+    }
+    .play-btn{
+      width: 100px;
+      height: 100px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: #fff;
+      animation: animate-pulse 3s linear infinite;
+  }
+  .play i{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #000;
+      font-size: 40px;
+      text-align: center;
+  
+  }
+  .menu ul li a{
+    border-radius: 10px;
+    padding: 8px 20px;
+    transition: .2s linear;
+  }
+  .menu ul li a:hover{
+    border-bottom: 4px solid #fff;
+  }
+  
+  
+  .bottom-part .logo-part img{
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+  }
+    }
+
+    @keyframes animate-pulse{
+      0%{
+          box-shadow: 0 0 0 0 rgba(255,109,74,0.7),  0 0 0 0 rgba(255,109,74,0.7);
+      }
+      40%{
+          box-shadow: 0 0 0 50px rgba(255,109,74,0.0),  0 0 0 0 rgba(255,109,74,0.7);
+      }
+      80%{
+          box-shadow: 0 0 0 50px rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+      }
+      100%{
+          box-shadow: 0 0 0 0 rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+      }
+      
+  }
+  
+    
+
+    
+  
